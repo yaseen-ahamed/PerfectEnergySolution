@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import RootLayout from './layouts/RootLayout';
 import Home from './pages/Home';
 import About from './pages/About';
@@ -60,6 +61,7 @@ function App() {
           <Route path="terms-of-service" element={<TermsOfService />} />
         </Route>
       </Routes>
+      <Analytics />
     </BrowserRouter>
   );
 }
